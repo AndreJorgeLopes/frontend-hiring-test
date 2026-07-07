@@ -8,7 +8,7 @@ export const GlobalAppStyle = createGlobalStyle`
   }
 
   body {
-    background-color: background-01;
+    background-color: #2b2b2b;
   }
 
   #root {
